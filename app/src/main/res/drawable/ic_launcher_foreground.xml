@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple gravestone silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,30 C44,24 48,20 54,20 C60,20 64,24 64,30 L64,75 L44,75 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,75 L70,75 L70,80 L38,80 Z"/>
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M50,35 L58,35 L58,37 L50,37 Z"/>
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M48,42 L60,42 L60,44 L48,44 Z"/>
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M48,48 L60,48 L60,50 L48,50 Z"/>
+</vector>
